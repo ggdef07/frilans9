@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Личный кабинет | Екатерина</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .back-btn {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      padding: 10px 20px;
+      background: rgba(255, 25, 174, 0.2);
+      border: 1px solid var(--neon-pink);
+      color: var(--neon-pink);
+      border-radius: 30px;
+      cursor: pointer;
+      z-index: 100;
+    }
+  </style>
+</head>
+<body>
+
+  <button class="back-btn" onclick="window.location.href='index.html'">← Назад</button>
+
+  <div id="loading" style="opacity:1; visibility:visible; background:#0F0F12;">
+    <div class="loader"></div>
+  </div>
+
+  <div id="dashboard-content" style="display:none; padding:80px 20px;">
+    <div class="container">
+      <div style="text-align:center; margin-bottom:50px;">
+        <h2 class="section-title">Личный кабинет</h2>
+        <p style="font-size:1.2rem; color:var(--soft-pink);">Добро пожаловать, Алина!</p>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:25px;">
+        <div style="background:rgba(20,20,30,0.9); border:1px solid var(--neon-pink); border-radius:16px; padding:25px; text-align:center;">
+          <h3>Фриланс с нуля</h3>
+          <p>Прогресс: 65%</p>
+          <div style="height:10px; background:#333; border-radius:5px; margin:15px 0; overflow:hidden;">
+            <div style="height:100%; background:var(--neon-pink); width:65%;"></div>
+          </div>
+          <button class="btn btn-primary" style="width:100%;">Продолжить</button>
+        </div>
+        <div style="background:rgba(20,20,30,0.9); border:1px solid var(--neon-pink); border-radius:16px; padding:25px; text-align:center;">
+          <h3>Бонусы</h3>
+          <p>Чек-листы, шаблоны, чат</p>
+          <button class="btn btn-primary" style="width:100%;">Скачать</button>
+        </div>
+        <div style="background:rgba(20,20,30,0.9); border:1px solid var(--neon-pink); border-radius:16px; padding:25px; text-align:center;">
+          <h3>Поддержка</h3>
+          <p>Напиши через WhatsApp</p>
+          <a href="https://wa.me/79991234567" target="_blank" class="btn btn-primary" style="width:100%; text-decoration:none; color:white;">Написать</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Simulate loading
+    setTimeout(() => {
+      document.getElementById('loading').style.opacity = '0';
+      document.getElementById('loading').style.visibility = 'hidden';
+      document.getElementById('dashboard-content').style.display = 'block';
+    }, 1500);
+  </script>
+</body>
+</html>
